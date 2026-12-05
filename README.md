@@ -6,82 +6,82 @@
 ![Electron](https://img.shields.io/badge/Electron-Desktop-47848F?style=for-the-badge&logo=electron&logoColor=white)
 ![Capacitor](https://img.shields.io/badge/Capacitor-Android-119EFF?style=for-the-badge&logo=capacitor&logoColor=white)
 
-**Tally** es un gestor de finanzas personales *local-first*, privado, gratuito y multiplataforma (**Web**, **Windows `.exe`** y **Android `.apk`**), diseñado con una interfaz minimalista para registrar y analizar ingresos y gastos sin depender de cuentas en la nube ni servidores externos.
+**Tally** is a minimalist, local-first, private, and free cross-platform personal finance manager (**Web**, **Windows `.exe`**, and **Android `.apk`**) designed to track and analyze income and expenses without cloud accounts or external servers.
 
 ---
 
-## ✨ Características principales
+## ✨ Key Features
 
-- **💸 Registro rápido de Ingresos y Gastos**:
-  - Pestañas diferenciadas por temática: **Ingresos** (verde esmeralda `emerald-500`) y **Gastos** (rojo coral `rose-500`), ordenadas cronológicamente del movimiento más reciente al más antiguo.
-  - Desplegable interactivo de **etiquetas/fuentes persistentes** separado para ingresos y gastos (`etiquetasIngresos` y `etiquetasGastos`), con creación rápida inline, eliminación, notas opcionales y selector de fecha nativo adaptado al tema.
+- **💸 Fast Income & Expense Tracking**:
+  - Dedicated theme-coded tabs: **Income** (emerald green `emerald-500`) and **Expenses** (coral red `rose-500`), sorted chronologically from newest to oldest.
+  - Interactive dropdown for **persistent tags/sources** stored separately for income and expenses (`etiquetasIngresos` and `etiquetasGastos`), with inline creation, deletion, optional notes, and a theme-aware native date picker.
 
-- **🔎 Filtros combinados en tiempo real**:
-  - Búsqueda por texto (fuente, notas o fecha), filtro rápido por píldoras de etiqueta y selector compacto de **fecha** (un día concreto o rango `Desde` – `Hasta`).
-  - Recálculo instantáneo del **Total filtrado** en la cabecera.
+- **🔎 Combined Real-Time Filtering**:
+  - Filter simultaneously by text search (source, notes, or date), quick tag pills, and a compact **date filter** (single day or `From` – `To` range).
+  - Live recalculation of the **Filtered Total** in the header.
 
-- **📊 Resumen analítico (`sky-500`)**:
-  - **Comparativa de los últimos 4 periodos** (`Día`, `Semana`, `Mes`, `Año`) con barra vertical de gasto (verde/rojo/gris según supere o no al ingreso) y línea horizontal de referencia para el ingreso.
-  - **Balance neto total** (`Ingresos - Gastos`) y tarjetas de **récords máximos** (mayor gasto y mayor ingreso registrados).
-  - **Comparativa mensual dividida por fuente**: bloques paralelos de **Gastos** e **Ingresos** comparando el mes anterior frente al mes seleccionado, con variación porcentual y scroll interno compacto.
-  - **Gráfico anual acumulado diario (SVG)**: evolución continua de ingresos y gastos desde el 1 de enero hasta el 31 de diciembre del año en curso, con reinicio automático al empezar cada año e inspección interactiva por día.
+- **📊 Analytical Summary (`sky-500`)**:
+  - **Last 4 Periods Comparison** (`Day`, `Week`, `Month`, `Year`) with vertical expense bars (green/red/gray relative to income) and horizontal income reference lines.
+  - **Net Savings / Balance** (`Income - Expenses`) and **All-Time Records** cards (highest expense and highest income).
+  - **Monthly Comparison Split by Source**: side-by-side **Expenses** and **Income** tables comparing the previous month against the selected month with percentage variation and compact internal scrolling.
+  - **Cumulative Annual Daily SVG Chart**: continuous income and expense curves from January 1st through December 31st of the active year, resetting cleanly every new year with interactive daily inspection.
 
-- **🔒 Privacidad y copias de seguridad**:
-  - Almacenamiento 100 % local en el dispositivo (`localStorage` bajo la clave `'Tally-data'`).
-  - Exportación e importación manual en JSON (`Tally-backup-YYYY-MM-DD.json`).
-  - **Backup de emergencia mensual automático** (`'Tally-emergency-backup'` en navegador y `Tally-emergency-backup.json` en `userData` en Electron), generado/actualizado automáticamente el día 1 de cada mes y restaurable desde **Ajustes** con confirmación previa.
+- **🔒 Privacy & Backups**:
+  - 100% local storage on your device (`localStorage` under `'Tally-data'`).
+  - Manual JSON export and import (`Tally-backup-YYYY-MM-DD.json`).
+  - **Automatic Monthly Emergency Backup** (`'Tally-emergency-backup'` in the browser and `Tally-emergency-backup.json` in Electron `userData`), automatically created/overwritten on the 1st of every month and restorable with confirmation from Settings.
 
-- **🎨 Personalización e idiomas**:
-  - Soporte completo para **Modo Oscuro** y **Modo Claro**.
-  - Traducida íntegramente a **6 idiomas**: **Español**, **English**, **Français**, **Português**, **Deutsch** e **Italiano**.
+- **🎨 Customization & Languages**:
+  - Full **Dark Mode** and **Light Mode** support.
+  - Localized into **6 languages**: **Español**, **English**, **Français**, **Português**, **Deutsch**, and **Italiano**.
 
 ---
 
-## 🛠️ Stack tecnológico
+## 🛠️ Tech Stack
 
-| Tecnología | Uso |
+| Technology | Purpose |
 | :--- | :--- |
-| **[Next.js](https://nextjs.org/)** | Framework React (App Router) con exportación estática (`output: 'export'`) |
-| **[TypeScript](https://www.typescriptlang.org/)** | Tipado estricto en contexto, utilidades de análisis, traducción y UI |
-| **[Tailwind CSS](https://tailwindcss.com/)** | Diseño responsivo con soporte para modo claro/oscuro y temáticas por pestaña |
-| **[Electron](https://www.electronjs.org/)** | Empaquetado nativo para escritorio Windows (`.exe`) e IPC para backup en disco |
-| **[Capacitor](https://capacitorjs.com/)** | Empaquetado nativo para Android (`.apk`) |
+| **[Next.js](https://nextjs.org/)** | React framework (App Router) configured with static export (`output: 'export'`) |
+| **[TypeScript](https://www.typescriptlang.org/)** | Strict type safety across context, analytics utilities, translations, and UI |
+| **[Tailwind CSS](https://tailwindcss.com/)** | Responsive styling with Light/Dark mode and per-tab themes |
+| **[Electron](https://www.electronjs.org/)** | Native Windows desktop packaging (`.exe`) and IPC disk backup sync |
+| **[Capacitor](https://capacitorjs.com/)** | Native Android mobile packaging (`.apk`) |
 
 ---
 
-## 🚀 Desarrollo y compilación
+## 🚀 Development & Build Commands
 
-### 1. Instalar dependencias y arrancar en desarrollo
+### 1. Install dependencies & run development server
 
 ```bash
 npm install
 npm run dev
 ```
 
-Abre [http://localhost:3000](http://localhost:3000) en tu navegador.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-### 2. Compilar exportación estática (Web)
+### 2. Build static export (Web)
 
 ```bash
 npm run build
 ```
 
-Genera la carpeta estática `out/` lista para desplegar o empaquetar en escritorio y móvil.
+Generates the static `out/` directory ready for web hosting or desktop/mobile packaging.
 
-### 3. Compilar para Windows (Electron `.exe`)
+### 3. Build for Windows (Electron `.exe`)
 
 ```bash
 npm run build
 npm run dist
 ```
 
-*(También disponible como `npm run electron` para previsualizar en ventana local o `npm run build:exe`.)*
+*(Also supports `npm run electron` for local desktop preview or `npm run build:exe`.)*
 
-### 4. Sincronizar y compilar para Android (Capacitor `.apk`)
+### 4. Sync & build for Android (Capacitor `.apk`)
 
 ```bash
 npm run build
 npx cap sync android
 ```
 
-Después abre el proyecto en Android Studio con `npx cap open android` o compila con Gradle desde `android/` (`./gradlew assembleDebug`).
+Then open the project in Android Studio with `npx cap open android` or build via Gradle inside `android/` (`./gradlew assembleDebug`).
