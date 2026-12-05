@@ -8,6 +8,8 @@
 
 **Tally** is a minimalist, local-first, private, and free cross-platform personal finance manager (**Web**, **Windows `.exe`**, and **Android `.apk`**) designed to track and analyze income and expenses without cloud accounts or external servers.
 
+🌐 **Live Web App:** [https://tally-lake-mu.vercel.app](https://tally-lake-mu.vercel.app)
+
 ---
 
 ## ✨ Key Features
